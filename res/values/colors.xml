@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cal_background">#FF0B0F14</color>
+    <color name="cal_card">#FF161D26</color>
+    <color name="cal_card_selected">#FF202B38</color>
+    <color name="cal_accent">#FF00E5FF</color>
+    <color name="cal_accent_dim">#2600E5FF</color>
+    <color name="cal_text_primary">#FFF0F4F8</color>
+    <color name="cal_text_secondary">#FF8A99AD</color>
+    <color name="cal_weekend">#FFEF4444</color>
+    <color name="cal_divider">#1AFFFFFF</color>
+    <color name="cal_event_dot">#FF00E5FF</color>
+</resources>

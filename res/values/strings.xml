@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Takvim</string>
+    <string name="today">Bugün</string>
+    <string name="no_events">Bu gün için planlanmış etkinlik yok</string>
+    <string name="events_header">Günün Etkinlikleri</string>
+    <string name="add_event">Etkinlik Ekle</string>
+    <string name="new_event_title">Yeni Etkinlik</string>
+    <string name="event_title_hint">Etkinlik başlığı</string>
+    <string name="event_desc_hint">Açıklama (İsteğe bağlı)</string>
+    <string name="event_loc_hint">Konum (İsteğe bağlı)</string>
+    <string name="event_time_label">Saat (SS:DD formatında, örn. 14:30)</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="delete">Sil</string>
+    <string name="all_day">Tüm gün</string>
+    <string name="permission_required">Takvim İzni Gerekli</string>
+    <string name="permission_rationale">Etkinliklerinizi görüntülemek ve takvime kaydetmek için takvim erişim izni gereklidir.</string>
+    <string name="grant_permission">İzin Ver</string>
+    <string name="event_saved">Etkinlik başarıyla kaydedildi</string>
+    <string name="event_deleted">Etkinlik silindi</string>
+    <string name="fill_title">Lütfen bir etkinlik başlığı girin</string>
+</resources>

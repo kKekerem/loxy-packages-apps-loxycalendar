@@ -1,0 +1,16 @@
+android_app {
+    name: "LoxyCalendar",
+    srcs: ["src/**/*.kt", "src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: [
+        "androidx.appcompat_appcompat",
+        "androidx.core_core-ktx",
+        "com.google.android.material_material",
+    ],
+    overrides: [
+        "Calendar",
+    ],
+    sdk_version: "current",
+    product_specific: true,
+    certificate: "platform",
+}
